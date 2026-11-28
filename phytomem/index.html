@@ -39,7 +39,8 @@ body { margin: 0; background: #f5f2ec; color: #26372e; font: 1rem/1.65 system-ui
 }
 .hero h1 { margin: 0 0 1rem; color: #173e30; font: 600 clamp(3rem, 6vw, 5.5rem)/.98 Georgia, serif; letter-spacing: -.055em; overflow-wrap: anywhere; }
 .hero-intro { max-width: 29rem; margin: 0 auto 1.5rem; color: #36473e; font-size: clamp(1rem, 1.5vw, 1.125rem); }
-.hero-action { width: min(100%, 19rem); margin-inline: auto; }
+.hero-action { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .75rem; }
+.affiliate-note { margin: 1.25rem 0 0; color: #36473e; font-size: .875rem; }
 .cta { display: flex; justify-content: center; align-items: center; gap: .75rem; min-height: 3.25rem; padding: .75rem 1.25rem; border-radius: .75rem; background: #1d523d; color: white; font-weight: 750; text-decoration: none; box-shadow: 0 .45rem 1rem #123d3429; }
 .cta:hover { background: #133b2a; }
 a:focus-visible { outline: 3px solid #9d6025; outline-offset: 4px; }
@@ -51,10 +52,14 @@ a:focus-visible { outline: 3px solid #9d6025; outline-offset: 4px; }
 <section class="hero" aria-labelledby="product">
 <div class="hero-copy">
 <h1 id="product">PhytoMem One</h1>
-<p class="hero-intro">Visit the seller’s website for package options, shipping, and returns.</p>
-<div class="hero-action">
-<a class="cta" href="https://3ab02c1h1yvqtk2jvvu8u1xs2z.hop.clickbank.net" rel="sponsored noopener">View seller’s offer <span aria-hidden="true">→</span></a>
-</div>
+<p class="hero-intro">Select your country to view the seller’s offer. Confirm shipping availability and purchase terms on the seller’s website.</p>
+<nav class="hero-action" aria-label="Country options">
+<a class="cta" href="https://3ab02c1h1yvqtk2jvvu8u1xs2z.hop.clickbank.net" rel="sponsored noopener">United States</a>
+<a class="cta" href="https://3ab02c1h1yvqtk2jvvu8u1xs2z.hop.clickbank.net" rel="sponsored noopener">Australia</a>
+<a class="cta" href="https://3ab02c1h1yvqtk2jvvu8u1xs2z.hop.clickbank.net" rel="sponsored noopener">Canada</a>
+<a class="cta" href="https://3ab02c1h1yvqtk2jvvu8u1xs2z.hop.clickbank.net" rel="sponsored noopener">United Kingdom</a>
+</nav>
+<p class="affiliate-note">Offerlabell may earn a commission from purchases made through these links.</p>
 </div>
 </section>
 </main>
